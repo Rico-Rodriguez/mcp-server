@@ -1,0 +1,6 @@
+# Runtime (mirrors pyproject.toml; mcp is pinned to the 1.x line because
+# the 2.x SDK renamed FastMCP and changed the server API)
+mcp>=1.2,<2
+pydantic>=2
+# Dev / tests
+pytest>=8
